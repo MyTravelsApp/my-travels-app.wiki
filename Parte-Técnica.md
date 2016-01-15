@@ -1,7 +1,7 @@
-* Tecnologías
-
-* Arquitectura
-Se ha usado el patron MVP.
+* **Tecnologías**
+Dagger para la inyección de dependencias.
+* **Arquitectura**
+  Se ha usado el patron MVP.
 
 
 Fuente(s) 
