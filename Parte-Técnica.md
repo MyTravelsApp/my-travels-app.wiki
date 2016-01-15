@@ -1,5 +1,7 @@
 * Tecnologías
+
 * Arquitectura
+Se ha usado el patron MVP.
 
 
 Fuente(s) 
